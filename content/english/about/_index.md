@@ -17,12 +17,31 @@ Decades of research on climate communication and behavioural science suggests th
 
 - January 2025: Pralay goes to India Science festival, Pune. Over 500 people played the game and supported our hypothesis about using games as a tool for climate communication.
 
+{{< gallery dir="images/isf_images" class="" height="1200" width="1200" webp="true" command="Fit" option="" zoomable="true" >}}
+
 - May 2025: Pralay’s first working prototype takes form! 
 
-- June 2025: Pralay won the Outstanding ELM Award at Ashoka University. 
+<img src = 'DSC09922.jpg'>
+
+
+- June 2025: Pralay won the Outstanding ELM Award at Ashoka University.
+
+<img src = 'IMG_4790.JPG'>
 
 - September 2025: Playtesting different iterations of Pralay continues across the globe.
 
 - January 2026: Meeplecon, Mumbai - Pralay faces its first exposure to the wider board game community. It received overwhelmingly positive reviews and feedback from  seasoned meeples and climate enthusiasts across 10 game sessions.
 
+{{< gallery dir="images/meeplecon_images" class="" height="1800" width="1800" webp="true" command="Fit" option="" zoomable="true" >}}
+
 - April 2026: Play for the Planet, UK - Pralay is showcased alongside other climate games. With an increasing interest among the scientific community in developing alternate modes of engagement, the conference validated Pralay’s unique fusion of stories, politics, and gameplay.
+
+{{< gallery dir="images/playforplanet_images" class="" height="1800" width="1800" webp="true" command="Fit" option="" zoomable="true" >}}
+
+- September 2026: Game-on Series, Science Gallery Bengaluru - Pralay is featured as part of the new game-on series at Science Gallery, with the game open to members of public to play.
+
+{{< gallery dir="images/sgb26_images" class="" height="1800" width="1800" webp="true" command="Fit" option="" zoomable="true" >}}
+
+- October 2026: Unlecture Series, Delhi - Abhishek, our co-founder, is invited to deliver a lecture on Pralay and climate change communication as part of Unlecture Series.
+
+{{< gallery dir="images/unlecture26_images" class="" height="1800" width="1800" webp="true" command="Fit" option="" zoomable="true" >}}

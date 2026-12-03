@@ -64,10 +64,16 @@ term     = ["HTML", "RSS", "md"]
 
 ############################# Imaging ############################
 [imaging]
-# See https://github.com/disintegration/imaging
-# Default JPEG or WebP quality setting. Default is 75.
+resampleFilter = "Lanczos"
+
+[imaging.jpeg]
 quality = 100
-resampleFilter = "lanczos"
+
+[imaging.webp]
+quality = 100
+
+[imaging.avif]
+quality = 100
 
 ############################ Caches ##############################
 [caches]

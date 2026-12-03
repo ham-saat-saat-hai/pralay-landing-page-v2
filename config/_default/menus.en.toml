@@ -23,7 +23,7 @@ weight = 4
 
 
 [[main]]
-name = "Game Sessions"
+name = "Gallery"
 url = "/game-sessions-gallery"
 weight = 4
 

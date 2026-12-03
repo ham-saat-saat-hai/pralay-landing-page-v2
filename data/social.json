@@ -9,6 +9,11 @@
       "name": "instagram",
       "icon": "fab fa-instagram",
       "link": "https://www.instagram.com/pralaythegame"
+    },
+        {
+      "name": "LinkedIn",
+      "icon": "fab fa-linkedin",
+      "link": "https://www.linkedin.com/company/pralay/"
     }
   ]
 }
