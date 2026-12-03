@@ -41,12 +41,34 @@
     <section class="section-sm {{ if (modBool $i 2) }}bg-gradient{{ end }}">
       <div class="container">
         <div class="row items-center justify-between">
-          <div
-            class="mb:md-0 {{ if not (modBool $i 2) }}
-              md:order-2
-            {{ end }} md:col-5 mb-6">
-            {{ partial "image" (dict "Src" .image "Alt" (.image_alt | default "feature image") "DisplayXL" "520x" "DisplayLG" "425x" "DisplayMD" "360x") }}
-          </div>
+                 <div
+          class="mb:md-0 {{ if not (modBool $i 2) }}md:order-2{{ end }} md:col-5 mb-6">
+
+          {{ if .video_embed }}
+            <div class="w-full overflow-hidden rounded-lg shadow">
+              <iframe
+                class="w-full aspect-video"
+                src="{{ .video_embed }}"
+                title="{{ .title }}"
+                loading="lazy"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+              </iframe>
+            </div>
+
+          {{ else if .image }}
+            {{ partial "image" (dict
+              "Src" .image
+              "Alt" "feature image"
+              "DisplayXL" "520x"
+              "DisplayLG" "425x"
+              "DisplayMD" "360x"
+            ) }}
+          {{ end }}
+
+        </div>
           <div
             class="{{ if not (modBool $i 2) }}
               md:order-1
