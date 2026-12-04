@@ -2,6 +2,7 @@
 title: Challenge of Climate Change Communication
 image: 'pralay-at-unlecture-series/1.jpg'
 date: 2026-12-02
+categories: ["Climate Change Communication"]
 ---
 In 2023, Australia signed a treaty with the Island Nation of Tuvalu to accept 280 residents every year as climate migrants. The Pacific island of around 11,000 people faces a climate crisis with rising sea levels, threats from severe tropical cyclones and rising temperatures. Last year the first migrants arrived in Australia. They are an early sign of what’s coming as climate change plays out.
 

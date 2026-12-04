@@ -2,6 +2,7 @@
 title: India Science Festival 2025
 image: 'a-player-playing-game.jpeg'
 date: 2025-02-15
+categories: ["Play Session"]
 ---
 We had a busy and exciting time at the India Science Festival (ISF) at Fergusson College this January, where we presented a board game version of Pralay. We had around 500 participants play our game :)
 

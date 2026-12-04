@@ -2,6 +2,7 @@
 title: Snapshots from 2026
 image: 'pralay-progress-update/1.jpg'
 date: 2026-11-06
+categories: ["Play Session"]
 ---
 A weather scientist, a psychology researcher, a science communicator and an environmental sociologist walk into a classroom. This isn’t the start of a joke. It's the creation of Pralay, a multiplayer cooperative strategy game with undertones of an impending climate crisis. And this year, around 100 players have played and enjoyed it!
 

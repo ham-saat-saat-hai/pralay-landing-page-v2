@@ -2,6 +2,7 @@
 title: Pralay's Principle of Climate Change Communication
 image: 'pralay-principle-of-communication/1.jpg'
 date: 2026-10-31
+categories: ["Climate Change Communication"]
 ---
 The following words were the concluding remarks by Carl Sagan in his 1985 testimony to the US Senate, informing the political leadership about climate change and what it would mean for us: 
 
